@@ -33,7 +33,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup",
+    "build": "tsup && tsc -p tsconfig.build.json --emitDeclarationOnly",
     "build:watch": "tsup --watch",
     "clean": "rm -rf dist",
     "typecheck": "tsc --noEmit",
@@ -46,10 +46,10 @@
   },
   "devDependencies": {
     "@types/node": "26.6.11",
-    "tsup": "8.5.1",
+    "tsup": "9.0.0",
     "tsx": "4.23.15",
-    "typescript": "6.0.3",
-    "vitest": "4.1.10"
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=22.0.0"
